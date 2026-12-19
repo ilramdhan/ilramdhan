@@ -2,3 +2,10 @@ tmp-docs/
 node_modules/
 .DS_Store
 .env
+
+# showcase video: keep only final renders
+video/raw/
+video/**/*.log
+video/**/*.tmp
+tmp/
+*.log
