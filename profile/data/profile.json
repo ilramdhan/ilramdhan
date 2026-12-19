@@ -1,0 +1,612 @@
+{
+  "name": "Ilham Ramadhan",
+  "handle": "ilramdhan",
+  "headline": "Fullstack Software Engineer",
+  "tagline": "Scalable Go microservices, Next.js frontends, and Kubernetes GitOps.",
+  "location": "Klaten, Central Java, Indonesia",
+  "summary": "Fullstack engineer building secure, scalable enterprise platforms and distributed microservices for 15+ departments. Go, Laravel, React/Next.js, PostgreSQL, Kubernetes, ArgoCD and Grafana observability, with DDD and Clean Architecture.",
+  "availability": "Open to collaboration",
+  "current": {
+    "role": "Fullstack Web Developer",
+    "company": "PT. Mutu Gading Tekstil",
+    "since": "2024-07"
+  },
+  "experience": [
+    {
+      "role": "Founder",
+      "company": "Extended Synaptic (Xyn Hub)",
+      "start": "2025-03",
+      "end": null,
+      "highlights": [
+        "Building ERP and custom software for businesses",
+        "Laravel, Livewire and Kotlin products"
+      ]
+    },
+    {
+      "role": "Fullstack Web Developer",
+      "company": "PT. Mutu Gading Tekstil",
+      "start": "2024-07",
+      "end": null,
+      "highlights": [
+        "Built HRIS: payroll, attendance, multi-level approvals",
+        "Go gRPC microservices + Next.js for 15 departments"
+      ]
+    },
+    {
+      "role": "Mobile Developer (Bangkit Academy)",
+      "company": "Bangkit Academy (Google, Tokopedia, Gojek, Traveloka)",
+      "start": "2023-08",
+      "end": "2023-12",
+      "highlights": [
+        "Kotlin, Jetpack Compose, Android architecture",
+        "Top 10 Capstone out of 639 teams"
+      ]
+    },
+    {
+      "role": "Android Engineering (Kotlin) Bootcamp Intern",
+      "company": "SYNRGY Academy",
+      "start": "2023-08",
+      "end": "2023-11",
+      "highlights": [
+        "Kotlin, OOP, MVC, Room and REST integration"
+      ]
+    },
+    {
+      "role": "Fullstack Web Developer Intern",
+      "company": "PT. Royal D'Paragon Land",
+      "start": "2023-03",
+      "end": "2023-06",
+      "highlights": [
+        "Laravel web app for daily CCTV check reports",
+        "Built sites with PHP, HTML, CSS and JavaScript"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Informatics (S.Kom), GPA 3.89/4.00, Cum Laude",
+      "school": "STMIK Sinar Nusantara",
+      "year": "2020-2024"
+    },
+    {
+      "degree": "Bachelor of Management (S.M), GPA 3.53/4.00",
+      "school": "Universitas Terbuka",
+      "year": "2020-2025"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Claude Academy: AI Fluency for students",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: AI Fluency for small businesses",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: AI Fluency for nonprofits",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Teaching AI Fluency",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: AI Fluency for pK–12 educators",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: AI Fluency for educators",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: AI Fluency for creative work",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: AI Fluency for builders",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Building effective human-agent teams",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: AI capabilities and limitations",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: AI Fluency: Framework and foundations",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Deploying Claude Enterprise with confidence",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Model Context Protocol: Advanced topics",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Introduction to Model Context Protocol",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Claude Code in action",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Claude Platform 101",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Introduction to Claude Tag",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Introduction to Claude Cowork",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Claude Code 101",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "Claude Academy: Claude 101",
+      "issuer": "Anthropic",
+      "year": "2026"
+    },
+    {
+      "name": "The Way To Go",
+      "issuer": "Educative",
+      "year": "2026"
+    },
+    {
+      "name": "Lean Six Sigma Green Belt",
+      "issuer": "PT Mutu Gading Tekstil",
+      "year": "2025"
+    },
+    {
+      "name": "Prompt Engineering untuk Software Developer",
+      "issuer": "Dicoding Indonesia",
+      "year": "2025"
+    },
+    {
+      "name": "Belajar Back-End Pemula dengan Python",
+      "issuer": "Dicoding Indonesia",
+      "year": "2025"
+    },
+    {
+      "name": "Belajar Dasar Google Cloud",
+      "issuer": "Dicoding Indonesia",
+      "year": "2025"
+    },
+    {
+      "name": "Belajar Penggunaan Generative AI",
+      "issuer": "Dicoding Indonesia",
+      "year": "2025"
+    },
+    {
+      "name": "AI Praktis untuk Produktivitas",
+      "issuer": "Dicoding Indonesia",
+      "year": "2025"
+    },
+    {
+      "name": "Financial Literacy 101",
+      "issuer": "Dicoding Indonesia",
+      "year": "2025"
+    },
+    {
+      "name": "Memulai Pemrograman dengan Dart",
+      "issuer": "Dicoding Indonesia",
+      "year": "2025"
+    },
+    {
+      "name": "Operating and System Tools - Basic Office Operator",
+      "issuer": "BNSP",
+      "year": "2024"
+    },
+    {
+      "name": "Belajar Dasar Structured Query Language (SQL)",
+      "issuer": "Dicoding Indonesia",
+      "year": "2024"
+    },
+    {
+      "name": "TOEFL ITP",
+      "issuer": "Indonesian International Education Foundation",
+      "year": "2024"
+    },
+    {
+      "name": "Belajar Dasar AI",
+      "issuer": "Dicoding Indonesia",
+      "year": "2024"
+    },
+    {
+      "name": "Belajar Dasar UX Design",
+      "issuer": "Dicoding Indonesia",
+      "year": "2024"
+    },
+    {
+      "name": "Belajar Machine Learning untuk Pemula",
+      "issuer": "Dicoding Indonesia",
+      "year": "2024"
+    },
+    {
+      "name": "Memulai Pemrograman dengan Python",
+      "issuer": "Dicoding Indonesia",
+      "year": "2024"
+    },
+    {
+      "name": "Belajar Dasar Visualisasi Data",
+      "issuer": "Dicoding Indonesia",
+      "year": "2024"
+    },
+    {
+      "name": "Belajar Pengembangan Aplikasi Android Intermediate",
+      "issuer": "Dicoding Indonesia",
+      "year": "2023"
+    },
+    {
+      "name": "Belajar Membuat Aplikasi Android dengan Jetpack Compose",
+      "issuer": "Dicoding Indonesia",
+      "year": "2023"
+    },
+    {
+      "name": "Belajar Prinsip Pemrograman SOLID",
+      "issuer": "Dicoding Indonesia",
+      "year": "2023"
+    },
+    {
+      "name": "Belajar Fundamental Aplikasi Android",
+      "issuer": "Dicoding Indonesia",
+      "year": "2023"
+    },
+    {
+      "name": "Belajar Membuat Aplikasi Android untuk Pemula",
+      "issuer": "Dicoding Indonesia",
+      "year": "2023"
+    },
+    {
+      "name": "Belajar Dasar Git dengan GitHub",
+      "issuer": "Dicoding Indonesia",
+      "year": "2023"
+    },
+    {
+      "name": "Pengenalan ke Logika Pemrograman (Programming Logic 101)",
+      "issuer": "Dicoding Indonesia",
+      "year": "2023"
+    },
+    {
+      "name": "Memulai Dasar Pemrograman untuk Menjadi Pengembang Software",
+      "issuer": "Dicoding Indonesia",
+      "year": "2023"
+    },
+    {
+      "name": "Memulai Pemrograman Dengan Kotlin",
+      "issuer": "Dicoding Indonesia",
+      "year": "2023"
+    },
+    {
+      "name": "PHP for Beginners",
+      "issuer": "Great Learning",
+      "year": "2023"
+    },
+    {
+      "name": "SQL",
+      "issuer": "Sololearn",
+      "year": ""
+    },
+    {
+      "name": "HTML",
+      "issuer": "Sololearn",
+      "year": ""
+    },
+    {
+      "name": "Java",
+      "issuer": "Sololearn",
+      "year": ""
+    }
+  ],
+  "projects": [
+    {
+      "name": "GoApps",
+      "description": "Microservices and financial costing platform on Kubernetes with GitOps.",
+      "stack": [
+        "Go",
+        "gRPC",
+        "Next.js",
+        "PostgreSQL",
+        "Kubernetes",
+        "ArgoCD",
+        "Grafana"
+      ],
+      "repo": "ilramdhan/goapps-backend",
+      "url": null
+    },
+    {
+      "name": "Dompetku",
+      "description": "Personal finance and budgeting app with 2FA, backups and AI receipt OCR.",
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "Supabase"
+      ],
+      "repo": "ilramdhan/dompetku",
+      "url": "https://dompetku.ilramdhan.dev/"
+    },
+    {
+      "name": "auto-dm",
+      "description": "Self-hosted Instagram keyword auto-reply and DM automation.",
+      "stack": [
+        "TypeScript"
+      ],
+      "repo": "ilramdhan/auto-dm",
+      "url": "https://autodm.ilramdhan.dev/"
+    },
+    {
+      "name": "numerouno-62",
+      "description": "Fast 3D stacking-penalty card game: bots offline or up to 10 friends online.",
+      "stack": [
+        "TypeScript",
+        "three.js"
+      ],
+      "repo": "ilramdhan/numerouno-62",
+      "url": "https://numerouno62.my.id/"
+    },
+    {
+      "name": "Second Brain",
+      "description": "AI-assisted task & notes PWA with kanban, calendar and timeline views.",
+      "stack": [
+        "TypeScript",
+        "PWA",
+        "AI"
+      ],
+      "repo": "ilramdhan/second-brain",
+      "url": "https://2ndbrain.ilramdhan.dev/"
+    },
+    {
+      "name": "FamDocs",
+      "description": "Open-source, end-to-end encrypted vault for family documents with expiry reminders.",
+      "stack": [
+        "Next.js",
+        "Web Crypto",
+        "TypeScript"
+      ],
+      "repo": "ilramdhan/fam-docs",
+      "url": "https://demo-famdocs.ilramdhan.dev/"
+    },
+    {
+      "name": "sslsync",
+      "description": "OpenSSF-certified CLI syncing SSL/TLS certificates across Linux servers.",
+      "stack": [
+        "CLI",
+        "Linux",
+        "SSL/TLS"
+      ],
+      "repo": "ilramdhan/sslsync",
+      "url": "https://ilramdhan.github.io/sslsync/"
+    },
+    {
+      "name": "GoPos",
+      "description": "Multi-tenant point of sales and payment system with Go REST APIs.",
+      "stack": [
+        "Go",
+        "SQL",
+        "REST"
+      ],
+      "repo": "ilramdhan/pos-api",
+      "url": "https://gopos.ilramdhan.dev"
+    },
+    {
+      "name": "start-from-here",
+      "description": "Agent skill that interviews you into a full project blueprint before coding.",
+      "stack": [
+        "JavaScript",
+        "AI Agents"
+      ],
+      "repo": "ilramdhan/start-from-here",
+      "url": "https://ilramdhan.github.io/start-from-here/"
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Go",
+      "PHP",
+      "Kotlin",
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "HTML5",
+      "CSS3"
+    ],
+    "frameworks": [
+      "Laravel",
+      "Laravel Livewire",
+      "React",
+      "Next.js",
+      "Node.js",
+      "Tailwind CSS",
+      "Shadcn UI",
+      "Jetpack Compose",
+      "gRPC",
+      "Protocol Buffers"
+    ],
+    "infra": [
+      "Kubernetes",
+      "Docker",
+      "GCP",
+      "GitHub Actions",
+      "ArgoCD",
+      "Grafana",
+      "Prometheus",
+      "Loki",
+      "Promtail",
+      "Nginx",
+      "Linux",
+      "Ubuntu",
+      "RabbitMQ"
+    ],
+    "databases": [
+      "PostgreSQL",
+      "MySQL",
+      "Oracle Database",
+      "Redis",
+      "Supabase"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Figma",
+      "VS Code",
+      "IntelliJ IDEA",
+      "PhpStorm",
+      "WebStorm",
+      "PyCharm",
+      "Android Studio",
+      "Postman",
+      "npm"
+    ]
+  },
+  "skillicons": {
+    "dev": "go,php,laravel,nextjs,react,ts,js,kotlin,py,tailwind,nodejs,html,css",
+    "infra": "docker,kubernetes,githubactions,grafana,prometheus,nginx,linux,ubuntu,rabbitmq,postgres,mysql,redis,gcp,supabase",
+    "tools": "figma,git,github,vscode,idea,phpstorm,webstorm,pycharm,androidstudio,postman,npm"
+  },
+  "socials": [
+    {
+      "label": "Website",
+      "url": "https://ilramdhan.dev",
+      "icon": "website",
+      "handle": "ilramdhan.dev"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ilramdhan",
+      "icon": "linkedin",
+      "handle": "in/ilramdhan"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ilramdhan",
+      "icon": "github",
+      "handle": "@ilramdhan"
+    },
+    {
+      "label": "X",
+      "url": "https://twitter.com/ilramadhan_",
+      "icon": "x",
+      "handle": "@ilramadhan_"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ilramadhan_",
+      "icon": "instagram",
+      "handle": "@ilramadhan_"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discordapp.com/users/568987901724065805",
+      "icon": "discord",
+      "handle": "Say hi"
+    },
+    {
+      "label": "Steam",
+      "url": "https://steamcommunity.com/profiles/76561199015659084",
+      "icon": "steam",
+      "handle": "Play together"
+    }
+  ],
+  "email": "me@ilramdhan.dev",
+  "website": "https://ilramdhan.dev",
+  "blog": {
+    "url": "https://ilramdhan.dev/blog",
+    "feed": null,
+    "sitemap": "https://ilramdhan.dev/sitemap.xml"
+  },
+  "blog_posts": [
+    {
+      "title": "Building FamDocs: an end-to-end encrypted vault for family documents",
+      "url": "https://ilramdhan.dev/blog/building-famdocs-an-end-to-end-encrypted-vault-for-family-documents",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Status Line Claude Code: Nggak Salah Branch Lagi Saat Multi-Terminal",
+      "url": "https://ilramdhan.dev/blog/status-line-claude-code-nggak-salah-branch-lagi-saat-multi-terminal",
+      "date": "2026-11-07"
+    },
+    {
+      "title": "6 Products in Less Than 30 Days: My 1-Month Shipping Spree Recap",
+      "url": "https://ilramdhan.dev/blog/6-products-in-less-than-30-days-my-1-month-shipping-spree-recap",
+      "date": "2026-10-25"
+    },
+    {
+      "title": "Stop Vibe Coding: Biar AI-mu Merencanakan Dulu Sebelum Menulis Kode",
+      "url": "https://ilramdhan.dev/blog/stop-vibe-coding-biar-ai-mu-merencanakan-dulu-sebelum-menulis-kode",
+      "date": "2026-10-25"
+    },
+    {
+      "title": "13+ Software Mahal Sekarang Gratis: Alternatif Open Source Photoshop, Premiere, Excel & Lainnya (ArtCraft)",
+      "url": "https://ilramdhan.dev/blog/13-software-mahal-sekarang-gratis-alternatif-open-source-photoshop-premiere-excel-lainnya-artcraft",
+      "date": "2026-10-18"
+    }
+  ],
+  "more_projects": [
+    {
+      "name": "Holiday API Indonesia",
+      "description": "API for Indonesian national holidays and joint leave per the 3-ministry SKB.",
+      "repo": "ilramdhan/holidayApi",
+      "url": "https://ilramdhan.dev/projects/holiday-api-indonesia"
+    }
+  ],
+  "honors": [],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": [
+      "ilramdhan",
+      "GithubStats",
+      "Snake-in-Contribution-Grid",
+      "skills-introduction-to-github",
+      "skills-secure-repository-supply-chain",
+      "tes"
+    ],
+    "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured. Private repos appear only if listed in projects[] (opt-in)."
+  },
+  "now": "Scaling GoApps microservices on Kubernetes and shipping indie products with AI agents.",
+  "wakatime": {
+    "user": "95544809-9c49-47ee-89fd-41985f53ae0d",
+    "url": "https://wakatime.com/@95544809-9c49-47ee-89fd-41985f53ae0d"
+  },
+  "linkedin": {
+    "experience": "https://www.linkedin.com/in/ilramdhan/details/experience/",
+    "certifications": "https://www.linkedin.com/in/ilramdhan/details/certifications/"
+  },
+  "cv": null,
+  "oss": {
+    "exclude": [
+      "CH2-PS254/easeyoga-app"
+    ],
+    "note": "Public repos never shown on the open-source card (e.g. group capstones)."
+  }
+}
