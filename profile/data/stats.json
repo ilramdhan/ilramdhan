@@ -23,79 +23,15 @@
     },
     {
       "year": 2026,
-      "count": 6892
+      "count": 6896
     }
   ],
   "oss": {
-    "opened": 763,
-    "merged": 753,
-    "repoCount": 10,
-    "top": [
-      {
-        "name": "mutugading/goapps-backend",
-        "url": "https://github.com/mutugading/goapps-backend",
-        "owner": "mutugading",
-        "prs": 284,
-        "merged": 281
-      },
-      {
-        "name": "mutugading/goapps-frontend",
-        "url": "https://github.com/mutugading/goapps-frontend",
-        "owner": "mutugading",
-        "prs": 178,
-        "merged": 176
-      },
-      {
-        "name": "mutugading/goapps-infra",
-        "url": "https://github.com/mutugading/goapps-infra",
-        "owner": "mutugading",
-        "prs": 175,
-        "merged": 174
-      },
-      {
-        "name": "mutugading/goapps-shared-proto",
-        "url": "https://github.com/mutugading/goapps-shared-proto",
-        "owner": "mutugading",
-        "prs": 106,
-        "merged": 105
-      },
-      {
-        "name": "CH2-PS254/easeyoga-app",
-        "url": "https://github.com/CH2-PS254/easeyoga-app",
-        "owner": "CH2-PS254",
-        "prs": 8,
-        "merged": 8
-      },
-      {
-        "name": "XynDev/pos-v1",
-        "url": "https://github.com/XynDev/pos-v1",
-        "owner": "XynDev",
-        "prs": 4,
-        "merged": 4
-      },
-      {
-        "name": "mutugading/docs-markdown",
-        "url": "https://github.com/mutugading/docs-markdown",
-        "owner": "mutugading",
-        "prs": 3,
-        "merged": 3
-      },
-      {
-        "name": "wahidabd/SynrgyNguli",
-        "url": "https://github.com/wahidabd/SynrgyNguli",
-        "owner": "wahidabd",
-        "prs": 3,
-        "merged": 2
-      }
-    ],
-    "orgs": [
-      "mutugading",
-      "CH2-PS254",
-      "XynDev",
-      "wahidabd",
-      "decolua",
-      "dicodingacademy"
-    ]
+    "opened": 0,
+    "merged": 0,
+    "repoCount": 0,
+    "top": [],
+    "orgs": []
   },
   "wakatime": {
     "hours": 2109,
@@ -168,17 +104,17 @@
   "followers": 105,
   "following": 132,
   "allTime": {
-    "contributions": 10089,
-    "commits": 9357,
-    "prs": 1311,
+    "contributions": 10093,
+    "commits": 9360,
+    "prs": 1312,
     "issues": 195,
     "reviews": 67,
     "restricted": 4701
   },
   "recent": {
-    "contributions": 7045,
-    "commits": 5571,
-    "prs": 1145,
+    "contributions": 7049,
+    "commits": 5574,
+    "prs": 1146,
     "issues": 191,
     "reviews": 64,
     "restricted": 1714,
@@ -260,12 +196,12 @@
       },
       {
         "date": "2026-01-03",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 6
       },
       {
         "date": "2026-01-04",
-        "contributionCount": 28,
+        "contributionCount": 27,
         "weekday": 0
       },
       {
@@ -1680,12 +1616,12 @@
       },
       {
         "date": "2026-10-14",
-        "contributionCount": 30,
+        "contributionCount": 31,
         "weekday": 3
       },
       {
         "date": "2026-10-15",
-        "contributionCount": 118,
+        "contributionCount": 117,
         "weekday": 4
       },
       {
@@ -1730,12 +1666,12 @@
       },
       {
         "date": "2026-10-24",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 6
       },
       {
         "date": "2026-10-25",
-        "contributionCount": 65,
+        "contributionCount": 64,
         "weekday": 0
       },
       {
@@ -1760,22 +1696,22 @@
       },
       {
         "date": "2026-10-30",
-        "contributionCount": 44,
+        "contributionCount": 46,
         "weekday": 5
       },
       {
         "date": "2026-10-31",
-        "contributionCount": 12,
+        "contributionCount": 10,
         "weekday": 6
       },
       {
         "date": "2026-11-01",
-        "contributionCount": 9,
+        "contributionCount": 10,
         "weekday": 0
       },
       {
         "date": "2026-11-02",
-        "contributionCount": 20,
+        "contributionCount": 19,
         "weekday": 1
       },
       {
@@ -1955,12 +1891,12 @@
       },
       {
         "date": "2026-12-08",
-        "contributionCount": 55,
+        "contributionCount": 56,
         "weekday": 2
       },
       {
         "date": "2026-12-09",
-        "contributionCount": 57,
+        "contributionCount": 56,
         "weekday": 3
       },
       {
@@ -1975,12 +1911,12 @@
       },
       {
         "date": "2026-12-12",
-        "contributionCount": 32,
+        "contributionCount": 33,
         "weekday": 6
       },
       {
         "date": "2026-12-13",
-        "contributionCount": 2,
+        "contributionCount": 1,
         "weekday": 0
       },
       {
@@ -2010,13 +1946,13 @@
       },
       {
         "date": "2026-12-19",
-        "contributionCount": 55,
+        "contributionCount": 59,
         "weekday": 6
       }
     ],
     "languageWeights": [
       {
-        "weight": 1256,
+        "weight": 1257,
         "edges": [
           {
             "size": 18295268,
@@ -3137,6 +3073,17 @@
         "weight": 5,
         "edges": [
           {
+            "size": 109156,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
             "size": 102580,
             "node": {
               "name": "TypeScript"
@@ -3215,10 +3162,6 @@
         ]
       },
       {
-        "weight": 3,
-        "edges": []
-      },
-      {
         "weight": 2,
         "edges": []
       },
@@ -3251,6 +3194,41 @@
       {
         "weight": 1,
         "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 10688615,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 47301,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 4116,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 4001,
+            "node": {
+              "name": "PowerShell"
+            }
+          },
+          {
+            "size": 157,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
       },
       {
         "weight": 1,
@@ -3297,41 +3275,6 @@
         "weight": 1,
         "edges": [
           {
-            "size": 10688615,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 47301,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 4116,
-            "node": {
-              "name": "Dockerfile"
-            }
-          },
-          {
-            "size": 4001,
-            "node": {
-              "name": "PowerShell"
-            }
-          },
-          {
-            "size": 157,
-            "node": {
-              "name": "Shell"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
             "size": 848,
             "node": {
               "name": "HTML"
@@ -3348,9 +3291,9 @@
     ]
   },
   "repos": {
-    "total": 213,
+    "total": 191,
     "public": 191,
-    "private": 22,
+    "private": 0,
     "stars": 1241,
     "forks": 93,
     "publicLanguages": [
@@ -5302,7 +5245,14 @@
       },
       {
         "weight": 1,
-        "edges": []
+        "edges": [
+          {
+            "size": 109156,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       },
       {
         "weight": 1,
@@ -5703,12 +5653,6 @@
       "forks": 29,
       "language": "TypeScript",
       "pushedAt": "2026-12-16T21:56:29Z"
-    },
-    "ilramdhan/numerouno-62": {
-      "stars": 1,
-      "forks": 0,
-      "language": "TypeScript",
-      "pushedAt": "2026-12-19T09:02:24Z"
     },
     "ilramdhan/second-brain": {
       "stars": 9,
