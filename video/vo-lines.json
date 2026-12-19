@@ -1,0 +1,111 @@
+{
+  "landscape": [
+    {
+      "id": "L01-hook",
+      "at": 0.4,
+      "text": "Does your GitHub profile still look like this?"
+    },
+    {
+      "id": "L02-generic",
+      "at": 4.2,
+      "text": "Or the same template everyone uses? Some even pay for it."
+    },
+    {
+      "id": "L03-turn",
+      "at": 8.3,
+      "text": "Here's a README that builds itself."
+    },
+    {
+      "id": "L04-reveal",
+      "at": 11.3,
+      "text": "Meet github dot com slash ilramdhan. Every card is a hand-built, animated SVG."
+    },
+    {
+      "id": "L06-stats",
+      "at": 20.3,
+      "text": "Over ten thousand contributions, rolling in live."
+    },
+    {
+      "id": "L07-streak",
+      "at": 25.2,
+      "text": "Active on three hundred and eight days this year."
+    },
+    {
+      "id": "L08-theme",
+      "at": 29.2,
+      "text": "Light or dark, the cards follow."
+    },
+    {
+      "id": "L09-langwaka",
+      "at": 32.4,
+      "text": "Languages and coding hours sync from GitHub and WakaTime, every night."
+    },
+    {
+      "id": "L10-links",
+      "at": 38.05,
+      "text": "And every card is a link: to projects, posts, and socials."
+    },
+    {
+      "id": "L11-tips",
+      "at": 42.95,
+      "text": "Rebuilt daily by GitHub Actions. Pure CSS, no paid tools."
+    },
+    {
+      "id": "L12-star",
+      "at": 48.35,
+      "text": "Like it? Star the repo and follow."
+    },
+    {
+      "id": "L13-socials",
+      "at": 52.05,
+      "text": "For tech and AI tips, follow on X or visit ilramdhan dot dev."
+    }
+  ],
+  "portrait": [
+    {
+      "id": "P01-hook",
+      "at": 0.3,
+      "text": "Does your GitHub profile still look like this?"
+    },
+    {
+      "id": "P02-generic",
+      "at": 3.1,
+      "text": "Same template as everyone. Some even pay for it."
+    },
+    {
+      "id": "P03-turn",
+      "at": 6.1,
+      "text": "Here's a README that builds itself."
+    },
+    {
+      "id": "P05-stats",
+      "at": 12.2,
+      "text": "Over ten thousand contributions, rolling in live."
+    },
+    {
+      "id": "P07-theme",
+      "at": 19.2,
+      "text": "Light or dark, the cards follow your theme."
+    },
+    {
+      "id": "P08-waka",
+      "at": 22.2,
+      "text": "Coding hours sync every night."
+    },
+    {
+      "id": "P09-links",
+      "at": 26.2,
+      "text": "Every card is a link."
+    },
+    {
+      "id": "P10-actions",
+      "at": 29.2,
+      "text": "Rebuilt daily by GitHub Actions."
+    },
+    {
+      "id": "P11-cta",
+      "at": 32.2,
+      "text": "Star the repo, and follow for more tech and AI tips."
+    }
+  ]
+}
