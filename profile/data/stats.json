@@ -1,0 +1,5782 @@
+{
+  "login": "ilramdhan",
+  "yearly": [
+    {
+      "year": 2021,
+      "count": 1
+    },
+    {
+      "year": 2022,
+      "count": 0
+    },
+    {
+      "year": 2023,
+      "count": 338
+    },
+    {
+      "year": 2024,
+      "count": 863
+    },
+    {
+      "year": 2025,
+      "count": 1988
+    },
+    {
+      "year": 2026,
+      "count": 6892
+    }
+  ],
+  "oss": {
+    "opened": 763,
+    "merged": 753,
+    "repoCount": 10,
+    "top": [
+      {
+        "name": "mutugading/goapps-backend",
+        "url": "https://github.com/mutugading/goapps-backend",
+        "owner": "mutugading",
+        "prs": 284,
+        "merged": 281
+      },
+      {
+        "name": "mutugading/goapps-frontend",
+        "url": "https://github.com/mutugading/goapps-frontend",
+        "owner": "mutugading",
+        "prs": 178,
+        "merged": 176
+      },
+      {
+        "name": "mutugading/goapps-infra",
+        "url": "https://github.com/mutugading/goapps-infra",
+        "owner": "mutugading",
+        "prs": 175,
+        "merged": 174
+      },
+      {
+        "name": "mutugading/goapps-shared-proto",
+        "url": "https://github.com/mutugading/goapps-shared-proto",
+        "owner": "mutugading",
+        "prs": 106,
+        "merged": 105
+      },
+      {
+        "name": "CH2-PS254/easeyoga-app",
+        "url": "https://github.com/CH2-PS254/easeyoga-app",
+        "owner": "CH2-PS254",
+        "prs": 8,
+        "merged": 8
+      },
+      {
+        "name": "XynDev/pos-v1",
+        "url": "https://github.com/XynDev/pos-v1",
+        "owner": "XynDev",
+        "prs": 4,
+        "merged": 4
+      },
+      {
+        "name": "mutugading/docs-markdown",
+        "url": "https://github.com/mutugading/docs-markdown",
+        "owner": "mutugading",
+        "prs": 3,
+        "merged": 3
+      },
+      {
+        "name": "wahidabd/SynrgyNguli",
+        "url": "https://github.com/wahidabd/SynrgyNguli",
+        "owner": "wahidabd",
+        "prs": 3,
+        "merged": 2
+      }
+    ],
+    "orgs": [
+      "mutugading",
+      "CH2-PS254",
+      "XynDev",
+      "wahidabd",
+      "decolua",
+      "dicodingacademy"
+    ]
+  },
+  "wakatime": {
+    "hours": 2109,
+    "dailyAvg": "3 hrs 30 mins",
+    "since": "since Aug 27 2023",
+    "languages": [
+      {
+        "name": "PHP",
+        "pct": 31,
+        "hours": 679
+      },
+      {
+        "name": "Blade Template",
+        "pct": 23,
+        "hours": 486
+      },
+      {
+        "name": "Markdown",
+        "pct": 8,
+        "hours": 180
+      },
+      {
+        "name": "Kotlin",
+        "pct": 7,
+        "hours": 146
+      }
+    ],
+    "editors": [
+      {
+        "name": "PhpStorm",
+        "pct": 62,
+        "hours": 1347
+      },
+      {
+        "name": "Claude Code",
+        "pct": 20,
+        "hours": 432
+      },
+      {
+        "name": "Android Studio",
+        "pct": 10,
+        "hours": 214
+      }
+    ],
+    "os": [
+      {
+        "name": "Windows",
+        "pct": 63,
+        "hours": 1364
+      },
+      {
+        "name": "Mac",
+        "pct": 22,
+        "hours": 484
+      },
+      {
+        "name": "Linux",
+        "pct": 14,
+        "hours": 310
+      }
+    ]
+  },
+  "latestRepo": {
+    "name": "warga62-autoplay",
+    "url": "https://github.com/ilramdhan/warga62-autoplay",
+    "description": "Bot auto-play untuk Warga +62, game monopoli satir Indonesia. Bot ini mengurus satu pertandingan penuh: membuat room, mengundang akun-akunmu, mengocok dadu tepat di zona ★ Perfect, mengambil keputusan beli/bangun/gadai/pinjam.",
+    "pushedAt": "2026-12-17"
+  },
+  "createdAt": "2021-03-04T09:52:57Z",
+  "followers": 105,
+  "following": 132,
+  "allTime": {
+    "contributions": 10089,
+    "commits": 9357,
+    "prs": 1311,
+    "issues": 195,
+    "reviews": 67,
+    "restricted": 4701
+  },
+  "recent": {
+    "contributions": 7045,
+    "commits": 5571,
+    "prs": 1145,
+    "issues": 191,
+    "reviews": 64,
+    "restricted": 1714,
+    "days": [
+      {
+        "date": "2025-12-19",
+        "contributionCount": 3,
+        "weekday": 5
+      },
+      {
+        "date": "2025-12-20",
+        "contributionCount": 22,
+        "weekday": 6
+      },
+      {
+        "date": "2025-12-21",
+        "contributionCount": 6,
+        "weekday": 0
+      },
+      {
+        "date": "2025-12-22",
+        "contributionCount": 33,
+        "weekday": 1
+      },
+      {
+        "date": "2025-12-23",
+        "contributionCount": 8,
+        "weekday": 2
+      },
+      {
+        "date": "2025-12-24",
+        "contributionCount": 18,
+        "weekday": 3
+      },
+      {
+        "date": "2025-12-25",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2025-12-26",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2025-12-27",
+        "contributionCount": 16,
+        "weekday": 6
+      },
+      {
+        "date": "2025-12-28",
+        "contributionCount": 9,
+        "weekday": 0
+      },
+      {
+        "date": "2025-12-29",
+        "contributionCount": 10,
+        "weekday": 1
+      },
+      {
+        "date": "2025-12-30",
+        "contributionCount": 13,
+        "weekday": 2
+      },
+      {
+        "date": "2025-12-31",
+        "contributionCount": 15,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-01",
+        "contributionCount": 23,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-02",
+        "contributionCount": 25,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-03",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-04",
+        "contributionCount": 28,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-05",
+        "contributionCount": 10,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-06",
+        "contributionCount": 21,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-07",
+        "contributionCount": 4,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-08",
+        "contributionCount": 7,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-09",
+        "contributionCount": 27,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-10",
+        "contributionCount": 4,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-11",
+        "contributionCount": 28,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-12",
+        "contributionCount": 4,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-13",
+        "contributionCount": 9,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-14",
+        "contributionCount": 8,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-15",
+        "contributionCount": 4,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-16",
+        "contributionCount": 2,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-17",
+        "contributionCount": 10,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-18",
+        "contributionCount": 12,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-19",
+        "contributionCount": 21,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-20",
+        "contributionCount": 9,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-21",
+        "contributionCount": 7,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-22",
+        "contributionCount": 4,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-23",
+        "contributionCount": 6,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-24",
+        "contributionCount": 12,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-25",
+        "contributionCount": 29,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-26",
+        "contributionCount": 28,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-27",
+        "contributionCount": 4,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-28",
+        "contributionCount": 19,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-29",
+        "contributionCount": 12,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-30",
+        "contributionCount": 21,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-31",
+        "contributionCount": 21,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-01",
+        "contributionCount": 45,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-02",
+        "contributionCount": 69,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-03",
+        "contributionCount": 18,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-04",
+        "contributionCount": 52,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-05",
+        "contributionCount": 29,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-06",
+        "contributionCount": 13,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-07",
+        "contributionCount": 27,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-08",
+        "contributionCount": 20,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-09",
+        "contributionCount": 17,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-10",
+        "contributionCount": 11,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-11",
+        "contributionCount": 5,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-12",
+        "contributionCount": 8,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-13",
+        "contributionCount": 2,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-14",
+        "contributionCount": 9,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-15",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-16",
+        "contributionCount": 2,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-17",
+        "contributionCount": 6,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-18",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-19",
+        "contributionCount": 18,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-20",
+        "contributionCount": 6,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-21",
+        "contributionCount": 1,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-22",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-23",
+        "contributionCount": 20,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-24",
+        "contributionCount": 16,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-25",
+        "contributionCount": 17,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-26",
+        "contributionCount": 9,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-27",
+        "contributionCount": 25,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-28",
+        "contributionCount": 16,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-01",
+        "contributionCount": 9,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-02",
+        "contributionCount": 19,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-03",
+        "contributionCount": 8,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-04",
+        "contributionCount": 34,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-05",
+        "contributionCount": 12,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-06",
+        "contributionCount": 10,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-07",
+        "contributionCount": 6,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-08",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-09",
+        "contributionCount": 6,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-10",
+        "contributionCount": 12,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-11",
+        "contributionCount": 4,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-12",
+        "contributionCount": 2,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-13",
+        "contributionCount": 6,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-14",
+        "contributionCount": 5,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-15",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-16",
+        "contributionCount": 7,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-17",
+        "contributionCount": 11,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-18",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-19",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-20",
+        "contributionCount": 49,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-21",
+        "contributionCount": 18,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-22",
+        "contributionCount": 40,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-23",
+        "contributionCount": 14,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-24",
+        "contributionCount": 4,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-25",
+        "contributionCount": 17,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-26",
+        "contributionCount": 13,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-27",
+        "contributionCount": 14,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-28",
+        "contributionCount": 2,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-29",
+        "contributionCount": 8,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-30",
+        "contributionCount": 5,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-31",
+        "contributionCount": 13,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-01",
+        "contributionCount": 13,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-02",
+        "contributionCount": 5,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-03",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-04",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-05",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-06",
+        "contributionCount": 10,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-07",
+        "contributionCount": 13,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-08",
+        "contributionCount": 23,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-09",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-10",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-11",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-12",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-13",
+        "contributionCount": 20,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-14",
+        "contributionCount": 27,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-15",
+        "contributionCount": 27,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-16",
+        "contributionCount": 21,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-17",
+        "contributionCount": 23,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-18",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-19",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-20",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-21",
+        "contributionCount": 2,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-22",
+        "contributionCount": 32,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-23",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-24",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-25",
+        "contributionCount": 4,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-26",
+        "contributionCount": 4,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-27",
+        "contributionCount": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-28",
+        "contributionCount": 5,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-29",
+        "contributionCount": 5,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-30",
+        "contributionCount": 26,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-01",
+        "contributionCount": 10,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-02",
+        "contributionCount": 6,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-03",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-04",
+        "contributionCount": 9,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-05",
+        "contributionCount": 21,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-06",
+        "contributionCount": 7,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-07",
+        "contributionCount": 48,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-08",
+        "contributionCount": 5,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-09",
+        "contributionCount": 13,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-10",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-11",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-12",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-13",
+        "contributionCount": 8,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-14",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-15",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-16",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-17",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-18",
+        "contributionCount": 4,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-19",
+        "contributionCount": 16,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-20",
+        "contributionCount": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-21",
+        "contributionCount": 7,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-22",
+        "contributionCount": 57,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-23",
+        "contributionCount": 37,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-24",
+        "contributionCount": 20,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-25",
+        "contributionCount": 45,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-26",
+        "contributionCount": 24,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-27",
+        "contributionCount": 18,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-28",
+        "contributionCount": 29,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-29",
+        "contributionCount": 56,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-30",
+        "contributionCount": 26,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-31",
+        "contributionCount": 18,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-01",
+        "contributionCount": 7,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-02",
+        "contributionCount": 39,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-03",
+        "contributionCount": 15,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-04",
+        "contributionCount": 18,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-05",
+        "contributionCount": 11,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-06",
+        "contributionCount": 38,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-07",
+        "contributionCount": 123,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-08",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-09",
+        "contributionCount": 33,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-10",
+        "contributionCount": 41,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-11",
+        "contributionCount": 37,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-12",
+        "contributionCount": 43,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-13",
+        "contributionCount": 22,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-14",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-15",
+        "contributionCount": 32,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-16",
+        "contributionCount": 8,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-17",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-18",
+        "contributionCount": 52,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-19",
+        "contributionCount": 19,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-20",
+        "contributionCount": 14,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-21",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-22",
+        "contributionCount": 42,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-23",
+        "contributionCount": 23,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-24",
+        "contributionCount": 15,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-25",
+        "contributionCount": 36,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-26",
+        "contributionCount": 25,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-27",
+        "contributionCount": 25,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-28",
+        "contributionCount": 38,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-29",
+        "contributionCount": 36,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-30",
+        "contributionCount": 15,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-01",
+        "contributionCount": 39,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-02",
+        "contributionCount": 33,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-03",
+        "contributionCount": 25,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-04",
+        "contributionCount": 2,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-05",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-06",
+        "contributionCount": 2,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-07",
+        "contributionCount": 6,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-08",
+        "contributionCount": 40,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-09",
+        "contributionCount": 5,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-10",
+        "contributionCount": 9,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-11",
+        "contributionCount": 2,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-12",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-13",
+        "contributionCount": 12,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-14",
+        "contributionCount": 15,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-15",
+        "contributionCount": 38,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-16",
+        "contributionCount": 35,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-17",
+        "contributionCount": 9,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-18",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-19",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-20",
+        "contributionCount": 8,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-21",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-22",
+        "contributionCount": 6,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-23",
+        "contributionCount": 4,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-24",
+        "contributionCount": 4,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-25",
+        "contributionCount": 4,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-26",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-27",
+        "contributionCount": 6,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-28",
+        "contributionCount": 24,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-29",
+        "contributionCount": 23,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-30",
+        "contributionCount": 30,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-31",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-01",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-02",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-03",
+        "contributionCount": 14,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-04",
+        "contributionCount": 33,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-05",
+        "contributionCount": 14,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-06",
+        "contributionCount": 8,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-07",
+        "contributionCount": 22,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-08",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-09",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-10",
+        "contributionCount": 11,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-11",
+        "contributionCount": 23,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-12",
+        "contributionCount": 20,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-13",
+        "contributionCount": 5,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-14",
+        "contributionCount": 4,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-15",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-16",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-17",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-18",
+        "contributionCount": 6,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-19",
+        "contributionCount": 10,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-20",
+        "contributionCount": 15,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-21",
+        "contributionCount": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-22",
+        "contributionCount": 1,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-23",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-24",
+        "contributionCount": 6,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-25",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-26",
+        "contributionCount": 10,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-27",
+        "contributionCount": 56,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-28",
+        "contributionCount": 8,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-29",
+        "contributionCount": 33,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-30",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-31",
+        "contributionCount": 29,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-01",
+        "contributionCount": 48,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-02",
+        "contributionCount": 5,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-03",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-04",
+        "contributionCount": 16,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-05",
+        "contributionCount": 11,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-06",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-07",
+        "contributionCount": 25,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-08",
+        "contributionCount": 4,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-09",
+        "contributionCount": 18,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-10",
+        "contributionCount": 2,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-11",
+        "contributionCount": 32,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-12",
+        "contributionCount": 6,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-13",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-14",
+        "contributionCount": 21,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-15",
+        "contributionCount": 18,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-16",
+        "contributionCount": 6,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-17",
+        "contributionCount": 11,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-18",
+        "contributionCount": 16,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-19",
+        "contributionCount": 4,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-20",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-21",
+        "contributionCount": 18,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-22",
+        "contributionCount": 42,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-23",
+        "contributionCount": 3,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-24",
+        "contributionCount": 25,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-25",
+        "contributionCount": 15,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-26",
+        "contributionCount": 23,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-27",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-28",
+        "contributionCount": 8,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-29",
+        "contributionCount": 19,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-30",
+        "contributionCount": 33,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-01",
+        "contributionCount": 5,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-02",
+        "contributionCount": 19,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-03",
+        "contributionCount": 157,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-04",
+        "contributionCount": 139,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-05",
+        "contributionCount": 100,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-06",
+        "contributionCount": 74,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-07",
+        "contributionCount": 47,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-08",
+        "contributionCount": 55,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-09",
+        "contributionCount": 59,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-10",
+        "contributionCount": 190,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-11",
+        "contributionCount": 38,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-12",
+        "contributionCount": 27,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-13",
+        "contributionCount": 51,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-14",
+        "contributionCount": 30,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-15",
+        "contributionCount": 118,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-16",
+        "contributionCount": 95,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-17",
+        "contributionCount": 45,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-18",
+        "contributionCount": 17,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-19",
+        "contributionCount": 16,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-20",
+        "contributionCount": 22,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-21",
+        "contributionCount": 72,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-22",
+        "contributionCount": 19,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-23",
+        "contributionCount": 11,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-24",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-25",
+        "contributionCount": 65,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-26",
+        "contributionCount": 29,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-27",
+        "contributionCount": 24,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-28",
+        "contributionCount": 15,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-29",
+        "contributionCount": 14,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-30",
+        "contributionCount": 44,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-31",
+        "contributionCount": 12,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-01",
+        "contributionCount": 9,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-02",
+        "contributionCount": 20,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-03",
+        "contributionCount": 36,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-04",
+        "contributionCount": 25,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-05",
+        "contributionCount": 4,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-06",
+        "contributionCount": 4,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-07",
+        "contributionCount": 4,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-08",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-09",
+        "contributionCount": 5,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-10",
+        "contributionCount": 8,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-11",
+        "contributionCount": 10,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-12",
+        "contributionCount": 27,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-13",
+        "contributionCount": 14,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-14",
+        "contributionCount": 17,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-15",
+        "contributionCount": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-16",
+        "contributionCount": 7,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-17",
+        "contributionCount": 27,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-18",
+        "contributionCount": 7,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-19",
+        "contributionCount": 10,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-20",
+        "contributionCount": 24,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-21",
+        "contributionCount": 8,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-22",
+        "contributionCount": 5,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-23",
+        "contributionCount": 25,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-24",
+        "contributionCount": 61,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-25",
+        "contributionCount": 23,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-26",
+        "contributionCount": 25,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-27",
+        "contributionCount": 17,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-28",
+        "contributionCount": 11,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-29",
+        "contributionCount": 63,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-30",
+        "contributionCount": 51,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-01",
+        "contributionCount": 26,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-02",
+        "contributionCount": 15,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-03",
+        "contributionCount": 36,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-04",
+        "contributionCount": 52,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-05",
+        "contributionCount": 42,
+        "weekday": 6
+      },
+      {
+        "date": "2026-12-06",
+        "contributionCount": 36,
+        "weekday": 0
+      },
+      {
+        "date": "2026-12-07",
+        "contributionCount": 115,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-08",
+        "contributionCount": 55,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-09",
+        "contributionCount": 57,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-10",
+        "contributionCount": 79,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-11",
+        "contributionCount": 32,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-12",
+        "contributionCount": 32,
+        "weekday": 6
+      },
+      {
+        "date": "2026-12-13",
+        "contributionCount": 2,
+        "weekday": 0
+      },
+      {
+        "date": "2026-12-14",
+        "contributionCount": 30,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-15",
+        "contributionCount": 8,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-16",
+        "contributionCount": 18,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-17",
+        "contributionCount": 51,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-18",
+        "contributionCount": 73,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-19",
+        "contributionCount": 55,
+        "weekday": 6
+      }
+    ],
+    "languageWeights": [
+      {
+        "weight": 1256,
+        "edges": [
+          {
+            "size": 18295268,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 7271571,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 62846,
+            "node": {
+              "name": "PLSQL"
+            }
+          },
+          {
+            "size": 53140,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 47046,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 25772,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 24726,
+            "node": {
+              "name": "Go Template"
+            }
+          },
+          {
+            "size": 17071,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 675,
+        "edges": [
+          {
+            "size": 8136018,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 6123,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1130,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 771,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 334,
+        "edges": [
+          {
+            "size": 93444,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 14313,
+            "node": {
+              "name": "Makefile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 322,
+        "edges": [
+          {
+            "size": 2555712,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 111822,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 56974,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 14234,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 12361,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1380,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 662,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 250,
+        "edges": [
+          {
+            "size": 5238,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 3944,
+            "node": {
+              "name": "Makefile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 153,
+        "edges": [
+          {
+            "size": 442818,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 15037,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 13344,
+            "node": {
+              "name": "HCL"
+            }
+          },
+          {
+            "size": 9745,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 5557,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3744,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 914,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 121,
+        "edges": [
+          {
+            "size": 1037864,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 36083,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 25049,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 22494,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2905,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1116,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 110,
+        "edges": [
+          {
+            "size": 1883443,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 19124,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 18461,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 6940,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 4531,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 4270,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 109,
+        "edges": [
+          {
+            "size": 2376581,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 312604,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 13196,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 12203,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1939,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 61,
+        "edges": [
+          {
+            "size": 1084326,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 37207,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 33114,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 3179,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 42,
+        "edges": [
+          {
+            "size": 824263,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 9656,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 7414,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 3200,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 857,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 37,
+        "edges": [
+          {
+            "size": 235086,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 2306,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1199,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 37,
+        "edges": [
+          {
+            "size": 504584,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 341944,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 15404,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 8998,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 720,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 36,
+        "edges": [
+          {
+            "size": 760338,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 175819,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 19489,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 693,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 593,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 34,
+        "edges": [
+          {
+            "size": 1176290,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 7540,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 4177,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1957,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 105,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 24,
+        "edges": [
+          {
+            "size": 31492,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 3610,
+            "node": {
+              "name": "Makefile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 23,
+        "edges": [
+          {
+            "size": 405262,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 10498,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 7428,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 6306,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 2247,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 22,
+        "edges": [
+          {
+            "size": 864038,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 39283,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 2316,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 20,
+        "edges": [
+          {
+            "size": 199473,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 71426,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 18104,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1421,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 19,
+        "edges": [
+          {
+            "size": 340995,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 4606,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 18,
+        "edges": [
+          {
+            "size": 208641,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 5020,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 18,
+        "edges": [
+          {
+            "size": 1486515,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 12960,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 3625,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 829,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 16,
+        "edges": [
+          {
+            "size": 108483,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 13589,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 6878,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1720,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 15,
+        "edges": [
+          {
+            "size": 67872,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 32459,
+            "node": {
+              "name": "Vue"
+            }
+          },
+          {
+            "size": 29131,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 3290,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1928,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1410,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1379,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 358,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 11,
+        "edges": [
+          {
+            "size": 13769003,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 1022961,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 980193,
+            "node": {
+              "name": "PLSQL"
+            }
+          },
+          {
+            "size": 101445,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 84204,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 13331,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 8423,
+            "node": {
+              "name": "Hack"
+            }
+          },
+          {
+            "size": 5236,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 11,
+        "edges": [
+          {
+            "size": 108549,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 2580,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1346,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1008,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 9,
+        "edges": [
+          {
+            "size": 128274,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 1572,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 9,
+        "edges": [
+          {
+            "size": 110802,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2194,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 162,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 8,
+        "edges": [
+          {
+            "size": 371508,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 279872,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 4354,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 2496,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2073,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1984,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1702,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 7,
+        "edges": [
+          {
+            "size": 174849,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 78578,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 2524,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1891,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1136,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 616,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 7,
+        "edges": [
+          {
+            "size": 376973,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 7629,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2980,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 869,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 6,
+        "edges": [
+          {
+            "size": 132276,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 5666,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 5157,
+            "node": {
+              "name": "PowerShell"
+            }
+          },
+          {
+            "size": 3146,
+            "node": {
+              "name": "Batchfile"
+            }
+          },
+          {
+            "size": 1357,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 915,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 6,
+        "edges": [
+          {
+            "size": 381293,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 132774,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 1862,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 653,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
+            "size": 55208,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2049,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
+            "size": 102580,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 488,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 178241,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 46627,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 1172,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 707,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 94717,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 10391,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 2015,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1106,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 3,
+        "edges": []
+      },
+      {
+        "weight": 2,
+        "edges": []
+      },
+      {
+        "weight": 2,
+        "edges": []
+      },
+      {
+        "weight": 2,
+        "edges": [
+          {
+            "size": 13335,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 2,
+        "edges": [
+          {
+            "size": 21545,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5669893,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2563280,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 27216,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 24862,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2108,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 2072,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 10688615,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 47301,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 4116,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 4001,
+            "node": {
+              "name": "PowerShell"
+            }
+          },
+          {
+            "size": 157,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 848,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 278,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "repos": {
+    "total": 213,
+    "public": 191,
+    "private": 22,
+    "stars": 1241,
+    "forks": 93,
+    "publicLanguages": [
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 2555712,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 111822,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 56974,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 14234,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 12361,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1380,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 662,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1176290,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 7540,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 4177,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1957,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 105,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 340995,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 4606,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 2376581,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 312604,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 13196,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 12203,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1939,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 55208,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2049,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 132276,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 5666,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 5157,
+            "node": {
+              "name": "PowerShell"
+            }
+          },
+          {
+            "size": 3146,
+            "node": {
+              "name": "Batchfile"
+            }
+          },
+          {
+            "size": 1357,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 915,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 199473,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 71426,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 18104,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1421,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 371508,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 279872,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 4354,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 2496,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2073,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1984,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1702,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 235086,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 2306,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1199,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 376973,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 7629,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2980,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 869,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 12774,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 442818,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 15037,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 13344,
+            "node": {
+              "name": "HCL"
+            }
+          },
+          {
+            "size": 9745,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 5557,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3744,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 914,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 405262,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 10498,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 7428,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 6306,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 2247,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 67872,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 32459,
+            "node": {
+              "name": "Vue"
+            }
+          },
+          {
+            "size": 29131,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 3290,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1928,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1410,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1379,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 358,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 178241,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 46627,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 1172,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 707,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 200845,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 162817,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 13477,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 3999,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 2236,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 243,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 207,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 108549,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 2580,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1346,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1008,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 13335,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 94717,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 10391,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 2015,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1106,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 864038,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 39283,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 2316,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 128274,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 1572,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 110802,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2194,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 162,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 208641,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 5020,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 381293,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 132774,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 1862,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 653,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 174849,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 78578,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 2524,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1891,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1136,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 616,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1037864,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 36083,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 25049,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 22494,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2905,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1116,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 73072,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 62086,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 4695,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 621,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 357,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5004,
+            "node": {
+              "name": "C#"
+            }
+          },
+          {
+            "size": 89,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 241581,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 3795,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1592,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 869,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 190090,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 2477,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 289,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 9649,
+            "node": {
+              "name": "Go"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 3137,
+            "node": {
+              "name": "Go"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 194317,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 139304,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 1034,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 93,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 46488,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 41424,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 929,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 59,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 91125,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 45617,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 4302,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 59,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 22025,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 70225,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 36003,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 285,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1116582,
+            "node": {
+              "name": "Jupyter Notebook"
+            }
+          },
+          {
+            "size": 1035892,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 5184,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 253,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 126,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 18798,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 463,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 6893,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 14220,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 59707,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 36003,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 1450,
+            "node": {
+              "name": "Vue"
+            }
+          },
+          {
+            "size": 842,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 357,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 59,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 155126,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 36003,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 285,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 7537,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1352,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 49994,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 12754,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 43685,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 42880,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 12243,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 8177,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 6728,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 9999,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5925,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 11918,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 4762,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 59196,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 18758,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 11241,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 6308,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 2978,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 2104,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 9514,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 6261,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 15556,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 2224,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 6076,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 4212,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 11498,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 7175,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 8558,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 4119,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 7431,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1470,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1712,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1348,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 13486,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 18991,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 4858,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 4835,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 4181,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 10626,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1344,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5326,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 20449,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 6465,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 6478,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 12059,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 11351,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5932,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5582,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 7217,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 8564,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 4967,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 13635,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 367,
+            "node": {
+              "name": "Java"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 7733,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 9768,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 11414,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 10555,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 7943,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 7458,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 3218,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 3233,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 10640,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5201,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 29820,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 1591,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 477,
+            "node": {
+              "name": "SCSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": []
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 47737,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 10143,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1883443,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 19124,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 18461,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 6940,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 4531,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 4270,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1486515,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 12960,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 3625,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 829,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 31492,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 3610,
+            "node": {
+              "name": "Makefile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 102580,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 559,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 488,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1084326,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 37207,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 33114,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 3179,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 21545,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 54792,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 20545,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 10600,
+            "node": {
+              "name": "Mermaid"
+            }
+          },
+          {
+            "size": 8407,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 706,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 108483,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 13589,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 6878,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1720,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 848,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 278,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 824263,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 9656,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 7414,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 3200,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 857,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5669893,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2563280,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 27216,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 24862,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2108,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 2072,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "recentRepos": [
+    {
+      "name": "warga62-autoplay",
+      "url": "https://github.com/ilramdhan/warga62-autoplay",
+      "description": "Bot auto-play untuk Warga +62, game monopoli satir Indonesia. Bot ini mengurus satu pertandingan penuh: membuat room, mengundang akun-akunmu, mengocok dadu tepat di zona ★ Perfect, mengambil keputusan beli/bangun/gadai/pinjam.",
+      "language": "JavaScript",
+      "stars": 3,
+      "pushedAt": "2026-12-17"
+    },
+    {
+      "name": "tempe-mak-nuk",
+      "url": "https://github.com/ilramdhan/tempe-mak-nuk",
+      "description": "Brand website & admin CMS for Tempe Mak Nuk, handmade tempeh since 2001 (Klaten, Indonesia). Next.js 16 · React 19 · Supabase · Drizzle · Tailwind 4.",
+      "language": "TypeScript",
+      "stars": 4,
+      "pushedAt": "2026-12-14"
+    },
+    {
+      "name": "ilramdhan.dev",
+      "url": "https://github.com/ilramdhan/ilramdhan.dev",
+      "description": "My Personal Web Portofolio",
+      "language": "TypeScript",
+      "stars": 7,
+      "pushedAt": "2026-12-14"
+    },
+    {
+      "name": "mailflare",
+      "url": "https://github.com/ilramdhan/mailflare",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-09"
+    },
+    {
+      "name": "claude-statusline",
+      "url": "https://github.com/ilramdhan/claude-statusline",
+      "description": "Compact, fast status line for Claude Code — model, branch, worktree, context, rate limits & cost at a glance",
+      "language": "Shell",
+      "stars": 3,
+      "pushedAt": "2026-11-07"
+    },
+    {
+      "name": "kedai-kopi-senja-uji",
+      "url": "https://github.com/ilramdhan/kedai-kopi-senja-uji",
+      "description": null,
+      "language": "HTML",
+      "stars": 2,
+      "pushedAt": "2026-11-07"
+    }
+  ],
+  "projects": {
+    "ilramdhan/goapps-backend": {
+      "stars": 7,
+      "forks": 0,
+      "language": "Go",
+      "pushedAt": "2026-12-19T09:43:20Z"
+    },
+    "ilramdhan/dompetku": {
+      "stars": 36,
+      "forks": 33,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-08T22:48:14Z"
+    },
+    "ilramdhan/auto-dm": {
+      "stars": 22,
+      "forks": 29,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-16T21:56:29Z"
+    },
+    "ilramdhan/numerouno-62": {
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-19T09:02:24Z"
+    },
+    "ilramdhan/second-brain": {
+      "stars": 9,
+      "forks": 6,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-13T23:07:42Z"
+    },
+    "ilramdhan/fam-docs": {
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-13T12:25:05Z"
+    },
+    "ilramdhan/sslsync": {
+      "stars": 3,
+      "forks": 0,
+      "language": "Go",
+      "pushedAt": "2026-12-13T03:53:52Z"
+    },
+    "ilramdhan/pos-api": {
+      "stars": 8,
+      "forks": 1,
+      "language": "Go",
+      "pushedAt": "2026-01-29T19:26:42Z"
+    },
+    "ilramdhan/start-from-here": {
+      "stars": 8,
+      "forks": 1,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-14T22:55:56Z"
+    }
+  },
+  "posts": [
+    {
+      "title": "Building FamDocs: an end-to-end encrypted vault for family documents",
+      "description": "Why I built an open-source, zero-knowledge vault for IDs, passports and insurance papers, and how the encryption works in the browser.",
+      "date": "2026-12-06T11:41:44.474+00:00",
+      "url": "https://ilramdhan.dev/blog/building-famdocs-an-end-to-end-encrypted-vault-for-family-documents"
+    },
+    {
+      "title": "Status Line Claude Code: Nggak Salah Branch Lagi Saat Multi-Terminal",
+      "description": "Banyak terminal Claude Code terbuka? Pasang status line yang selalu menampilkan folder, branch, worktree, model, konteks, dan rate limit. Ringan, aman, dan bisa dikustomisasi.\n",
+      "date": "2026-11-07T13:29:13.499+00:00",
+      "url": "https://ilramdhan.dev/blog/status-line-claude-code-nggak-salah-branch-lagi-saat-multi-terminal"
+    },
+    {
+      "title": "6 Products in Less Than 30 Days: My 1-Month Shipping Spree Recap",
+      "description": "Building 6 Products in Less Than 30 Days: Recap & Complete Source Code",
+      "date": "2026-10-25T10:25:12.995+00:00",
+      "url": "https://ilramdhan.dev/blog/6-products-in-less-than-30-days-my-1-month-shipping-spree-recap"
+    },
+    {
+      "title": "Stop Vibe Coding: Biar AI-mu Merencanakan Dulu Sebelum Menulis Kode",
+      "description": "AI bisa menulis ribuan baris kode dalam hitungan menit, tapi tanpa rencana project cepat berantakan. start-from-here adalah Agent Skill open source yang mewawancaraimu, lalu menulis blueprint lengkap (PRD, arsitektur, ERD, API, security, testing, roadmap, AGENTS.md) sebelum satu baris kode pun ditulis.",
+      "date": "2026-10-25T00:28:36.039+00:00",
+      "url": "https://ilramdhan.dev/blog/stop-vibe-coding-biar-ai-mu-merencanakan-dulu-sebelum-menulis-kode"
+    },
+    {
+      "title": "13+ Software Mahal Sekarang Gratis: Alternatif Open Source Photoshop, Premiere, Excel & Lainnya (ArtCraft)",
+      "description": "Kenalan ArtCraft: aplikasi *Craft gratis dan open source pengganti Photoshop, Premiere, Word, Excel, Figma, dan lainnya. Jalan di desktop dan browser.",
+      "date": "2026-10-18T12:13:44.358+00:00",
+      "url": "https://ilramdhan.dev/blog/13-software-mahal-sekarang-gratis-alternatif-open-source-photoshop-premiere-excel-lainnya-artcraft"
+    },
+    {
+      "title": "Cara Merapikan Google Drive Otomatis dengan Claude AI (Cuma 1 Prompt!)",
+      "description": "Kumpulan prompt Claude AI siap pakai (versi lengkap & singkat) untuk merapikan ribuan file dan folder di Google Drive secara otomatis, aman, dan terstruktur tanpa takut ada file yang terhapus.",
+      "date": "2026-10-15T06:12:09.333+00:00",
+      "url": "https://ilramdhan.dev/blog/cara-merapikan-google-drive-otomatis-dengan-claude-ai-cuma-1-prompt"
+    }
+  ]
+}

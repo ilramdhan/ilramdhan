@@ -1,0 +1,85 @@
+name: Regenerate profile cards
+
+# Loop safety: the bot commit only touches README.md, profile/dist/**, profile/data/stats.json and
+# profile/assets/icons/** (all excluded below), and pushes made with GITHUB_TOKEN never trigger workflows anyway.
+
+on:
+  schedule:
+    - cron: "47 1 * * *" # daily, odd minute to avoid the top-of-hour rush
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile/**"
+      - ".github/workflows/profile.yml"
+      - "!profile/dist/**"
+      - "!profile/data/stats.json"
+      - "!profile/assets/icons/**"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: profile-refresh
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: profile/package-lock.json
+
+      - name: Install dependencies
+        working-directory: profile
+        run: npm ci
+
+      - name: Generate cards
+        working-directory: profile
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: node src/index.mjs
+
+      - name: Test
+        working-directory: profile
+        run: npm test
+
+      - name: Commit and push if changed
+        run: |
+          git add -A README.md profile/dist profile/data/stats.json profile/assets/icons
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile cards"
+          for i in 1 2 3; do
+            git push && exit 0
+            echo "Push failed, rebasing (attempt $i)..."
+            git pull --rebase
+          done
+          git push
+
+      - name: Open or update tracking issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          run_url="https://github.com/$GH_REPO/actions/runs/$GITHUB_RUN_ID"
+          existing=$(gh issue list --label profile-refresh --state open --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "Profile refresh failed again: $run_url"
+          else
+            gh label create profile-refresh --description "Automated profile card refresh" --color ededed 2>/dev/null || true
+            gh issue create --title "Profile card refresh is failing" \
+              --label profile-refresh \
+              --body "The scheduled profile card regeneration failed. Latest run: $run_url"
+          fi
