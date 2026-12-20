@@ -9,3 +9,7 @@ video/**/*.log
 video/**/*.tmp
 tmp/
 *.log
+
+# videos live in GitHub Releases, not the repo
+video/*.mp4
+video/*.png
