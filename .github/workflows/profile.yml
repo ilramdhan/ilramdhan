@@ -1,7 +1,8 @@
 name: Regenerate profile cards
 
 # Loop safety: the bot commit only touches README.md, profile/dist/**, profile/data/stats.json and
-# profile/assets/icons/** (all excluded below), and pushes made with GITHUB_TOKEN never trigger workflows anyway.
+# profile/assets/icons/** (none match the paths below). Pushes made with PROFILE_TOKEN do trigger workflows, so keep
+# those exclusions in sync with the "Commit and push" step.
 
 on:
   schedule:
@@ -29,6 +30,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Admin token: the main ruleset requires PRs and only the admin role can bypass it.
+          token: ${{ secrets.PROFILE_TOKEN }}
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
