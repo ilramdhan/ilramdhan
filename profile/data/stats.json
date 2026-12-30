@@ -23,7 +23,7 @@
     },
     {
       "year": 2026,
-      "count": 7812
+      "count": 7846
     }
   ],
   "oss": {
@@ -98,7 +98,7 @@
     ]
   },
   "wakatime": {
-    "hours": 2215,
+    "hours": 2223,
     "dailyAvg": "3 hrs 37 mins",
     "since": "since Aug 27 2023",
     "languages": [
@@ -115,7 +115,7 @@
       {
         "name": "Markdown",
         "pct": 9,
-        "hours": 208
+        "hours": 209
       },
       {
         "name": "Kotlin",
@@ -132,7 +132,7 @@
       {
         "name": "Claude Code",
         "pct": 24,
-        "hours": 545
+        "hours": 554
       },
       {
         "name": "Android Studio",
@@ -149,7 +149,7 @@
       {
         "name": "Mac",
         "pct": 27,
-        "hours": 606
+        "hours": 615
       },
       {
         "name": "Linux",
@@ -159,35 +159,30 @@
     ]
   },
   "latestRepo": {
-    "name": "ilramdhan.dev",
-    "url": "https://github.com/ilramdhan/ilramdhan.dev",
-    "description": "My Personal Web Portofolio",
-    "pushedAt": "2026-12-28"
+    "name": "warga62-autoplay",
+    "url": "https://github.com/ilramdhan/warga62-autoplay",
+    "description": "Bot auto-play untuk Warga +62, game monopoli satir Indonesia. Bot ini mengurus satu pertandingan penuh: membuat room, mengundang akun-akunmu, mengocok dadu tepat di zona ★ Perfect, mengambil keputusan beli/bangun/gadai/pinjam.",
+    "pushedAt": "2026-12-30"
   },
   "createdAt": "2021-03-04T09:52:57Z",
   "followers": 120,
   "following": 134,
   "allTime": {
-    "contributions": 11009,
-    "commits": 8241,
-    "prs": 2696,
+    "contributions": 11043,
+    "commits": 8250,
+    "prs": 2712,
     "issues": 214,
-    "reviews": 551,
+    "reviews": 550,
     "restricted": 0
   },
   "recent": {
-    "contributions": 7850,
-    "commits": 5351,
-    "prs": 1849,
+    "contributions": 7874,
+    "commits": 5360,
+    "prs": 1865,
     "issues": 205,
-    "reviews": 359,
+    "reviews": 358,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-29",
-        "contributionCount": 10,
-        "weekday": 1
-      },
       {
         "date": "2025-12-30",
         "contributionCount": 13,
@@ -2010,8 +2005,13 @@
       },
       {
         "date": "2026-12-29",
-        "contributionCount": 39,
+        "contributionCount": 60,
         "weekday": 2
+      },
+      {
+        "date": "2026-12-30",
+        "contributionCount": 13,
+        "weekday": 3
       }
     ],
     "languageWeights": [
@@ -2098,10 +2098,10 @@
         ]
       },
       {
-        "weight": 657,
+        "weight": 672,
         "edges": [
           {
-            "size": 10656654,
+            "size": 10724272,
             "node": {
               "name": "TypeScript"
             }
@@ -2113,7 +2113,7 @@
             }
           },
           {
-            "size": 1442275,
+            "size": 1442751,
             "node": {
               "name": "JavaScript"
             }
@@ -2125,13 +2125,13 @@
             }
           },
           {
-            "size": 835788,
+            "size": 841220,
             "node": {
               "name": "HTML"
             }
           },
           {
-            "size": 331791,
+            "size": 332873,
             "node": {
               "name": "CSS"
             }
@@ -2151,16 +2151,16 @@
         ]
       },
       {
-        "weight": 552,
+        "weight": 547,
         "edges": [
           {
-            "size": 36507389,
+            "size": 36604591,
             "node": {
               "name": "PHP"
             }
           },
           {
-            "size": 8971293,
+            "size": 8983920,
             "node": {
               "name": "Blade"
             }
@@ -2539,6 +2539,29 @@
         "weight": 41,
         "edges": [
           {
+            "size": 82353,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 15401,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 4156,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 40,
+        "edges": [
+          {
             "size": 4600549,
             "node": {
               "name": "Blade"
@@ -2566,29 +2589,6 @@
             "size": 171,
             "node": {
               "name": "Dockerfile"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 41,
-        "edges": [
-          {
-            "size": 82353,
-            "node": {
-              "name": "Go"
-            }
-          },
-          {
-            "size": 15401,
-            "node": {
-              "name": "Makefile"
-            }
-          },
-          {
-            "size": 4156,
-            "node": {
-              "name": "Shell"
             }
           }
         ]
@@ -6139,12 +6139,20 @@
   },
   "recentRepos": [
     {
+      "name": "warga62-autoplay",
+      "url": "https://github.com/ilramdhan/warga62-autoplay",
+      "description": "Bot auto-play untuk Warga +62, game monopoli satir Indonesia. Bot ini mengurus satu pertandingan penuh: membuat room, mengundang akun-akunmu, mengocok dadu tepat di zona ★ Perfect, mengambil keputusan beli/bangun/gadai/pinjam.",
+      "language": "JavaScript",
+      "stars": 3,
+      "pushedAt": "2026-12-30"
+    },
+    {
       "name": "ilramdhan.dev",
       "url": "https://github.com/ilramdhan/ilramdhan.dev",
       "description": "My Personal Web Portofolio",
       "language": "TypeScript",
       "stars": 7,
-      "pushedAt": "2026-12-28"
+      "pushedAt": "2026-12-30"
     },
     {
       "name": "tempe-mak-nuk",
@@ -6161,14 +6169,6 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-27"
-    },
-    {
-      "name": "warga62-autoplay",
-      "url": "https://github.com/ilramdhan/warga62-autoplay",
-      "description": "Bot auto-play untuk Warga +62, game monopoli satir Indonesia. Bot ini mengurus satu pertandingan penuh: membuat room, mengundang akun-akunmu, mengocok dadu tepat di zona ★ Perfect, mengambil keputusan beli/bangun/gadai/pinjam.",
-      "language": "JavaScript",
-      "stars": 3,
-      "pushedAt": "2026-12-24"
     },
     {
       "name": "mailflare",
@@ -6210,7 +6210,7 @@
       "stars": 1,
       "forks": 0,
       "language": "TypeScript",
-      "pushedAt": "2026-12-29T07:48:32Z"
+      "pushedAt": "2026-12-30T08:42:11Z"
     },
     "ilramdhan/second-brain": {
       "stars": 9,
