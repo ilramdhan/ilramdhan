@@ -27,7 +27,7 @@
     },
     {
       "year": 2027,
-      "count": 18
+      "count": 77
     }
   ],
   "oss": {
@@ -102,13 +102,13 @@
     ]
   },
   "wakatime": {
-    "hours": 2231,
+    "hours": 2237,
     "dailyAvg": "3 hrs 38 mins",
     "since": "since Aug 27 2023",
     "languages": [
       {
         "name": "PHP",
-        "pct": 30,
+        "pct": 29,
         "hours": 679
       },
       {
@@ -119,7 +119,7 @@
       {
         "name": "Markdown",
         "pct": 9,
-        "hours": 214
+        "hours": 216
       },
       {
         "name": "Kotlin",
@@ -130,13 +130,13 @@
     "editors": [
       {
         "name": "PhpStorm",
-        "pct": 59,
+        "pct": 58,
         "hours": 1347
       },
       {
         "name": "Claude Code",
         "pct": 25,
-        "hours": 564
+        "hours": 569
       },
       {
         "name": "Android Studio",
@@ -153,7 +153,7 @@
       {
         "name": "Mac",
         "pct": 27,
-        "hours": 625
+        "hours": 632
       },
       {
         "name": "Linux",
@@ -163,35 +163,30 @@
     ]
   },
   "latestRepo": {
-    "name": "sslsync",
-    "url": "https://github.com/ilramdhan/sslsync",
-    "description": "Renew SSL/TLS certificates on many servers over SSH — checked before, verified after, rolled back automatically. Nginx, Apache, HAProxy, MinIO, PostgreSQL, Kubernetes.",
-    "pushedAt": "2027-01-01"
+    "name": "holidayApi",
+    "url": "https://github.com/ilramdhan/holidayApi",
+    "description": "Holiday API Indonesia 🇮🇩 API untuk mendapatkan informasi hari libur nasional dan cuti bersama Indonesia berdasarkan SKB 3 Menteri.",
+    "pushedAt": "2027-01-02"
   },
   "createdAt": "2021-03-04T09:52:57Z",
   "followers": 121,
   "following": 134,
   "allTime": {
-    "contributions": 11112,
-    "commits": 8258,
-    "prs": 2747,
+    "contributions": 11171,
+    "commits": 8269,
+    "prs": 2773,
     "issues": 214,
     "reviews": 549,
     "restricted": 0
   },
   "recent": {
-    "contributions": 7915,
-    "commits": 5368,
-    "prs": 1900,
+    "contributions": 7951,
+    "commits": 5379,
+    "prs": 1926,
     "issues": 205,
     "reviews": 357,
     "restricted": 0,
     "days": [
-      {
-        "date": "2026-01-01",
-        "contributionCount": 23,
-        "weekday": 4
-      },
       {
         "date": "2026-01-02",
         "contributionCount": 25,
@@ -2014,8 +2009,13 @@
       },
       {
         "date": "2027-01-01",
-        "contributionCount": 18,
+        "contributionCount": 36,
         "weekday": 5
+      },
+      {
+        "date": "2027-01-02",
+        "contributionCount": 41,
+        "weekday": 6
       }
     ],
     "languageWeights": [
@@ -2073,46 +2073,46 @@
         ]
       },
       {
-        "weight": 704,
+        "weight": 732,
         "edges": [
           {
-            "size": 11258433,
+            "size": 11947230,
             "node": {
               "name": "TypeScript"
             }
           },
           {
-            "size": 2714067,
+            "size": 2807758,
             "node": {
               "name": "Python"
             }
           },
           {
-            "size": 1443202,
+            "size": 1449455,
             "node": {
               "name": "JavaScript"
             }
           },
           {
-            "size": 1116855,
+            "size": 1119985,
             "node": {
               "name": "Shell"
             }
           },
           {
-            "size": 866613,
+            "size": 881440,
             "node": {
               "name": "HTML"
             }
           },
           {
-            "size": 339487,
+            "size": 342144,
             "node": {
               "name": "CSS"
             }
           },
           {
-            "size": 17345,
+            "size": 19820,
             "node": {
               "name": "PLpgSQL"
             }
@@ -2155,16 +2155,16 @@
         ]
       },
       {
-        "weight": 546,
+        "weight": 547,
         "edges": [
           {
-            "size": 37370022,
+            "size": 37423137,
             "node": {
               "name": "PHP"
             }
           },
           {
-            "size": 9194198,
+            "size": 9197375,
             "node": {
               "name": "Blade"
             }
@@ -2336,47 +2336,6 @@
         ]
       },
       {
-        "weight": 121,
-        "edges": [
-          {
-            "size": 1037864,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 36083,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 25049,
-            "node": {
-              "name": "PLpgSQL"
-            }
-          },
-          {
-            "size": 22494,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 2905,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 1116,
-            "node": {
-              "name": "Shell"
-            }
-          }
-        ]
-      },
-      {
         "weight": 110,
         "edges": [
           {
@@ -2448,6 +2407,47 @@
             "size": 1939,
             "node": {
               "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 103,
+        "edges": [
+          {
+            "size": 1037864,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 36083,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 25049,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 22494,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2905,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1116,
+            "node": {
+              "name": "Shell"
             }
           }
         ]
@@ -3688,27 +3688,45 @@
         "weight": 1,
         "edges": [
           {
-            "size": 11131257,
+            "size": 13398569,
             "node": {
               "name": "JavaScript"
             }
           },
           {
-            "size": 48761,
+            "size": 11745033,
+            "node": {
+              "name": "Rust"
+            }
+          },
+          {
+            "size": 489104,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 94182,
             "node": {
               "name": "CSS"
             }
           },
           {
-            "size": 4116,
+            "size": 16352,
+            "node": {
+              "name": "PowerShell"
+            }
+          },
+          {
+            "size": 6771,
             "node": {
               "name": "Dockerfile"
             }
           },
           {
-            "size": 4001,
+            "size": 1136,
             "node": {
-              "name": "PowerShell"
+              "name": "HTML"
             }
           },
           {
@@ -6126,6 +6144,14 @@
   },
   "recentRepos": [
     {
+      "name": "holidayApi",
+      "url": "https://github.com/ilramdhan/holidayApi",
+      "description": "Holiday API Indonesia 🇮🇩 API untuk mendapatkan informasi hari libur nasional dan cuti bersama Indonesia berdasarkan SKB 3 Menteri.",
+      "language": "Go",
+      "stars": 9,
+      "pushedAt": "2027-01-02"
+    },
+    {
       "name": "warga62-autoplay",
       "url": "https://github.com/ilramdhan/warga62-autoplay",
       "description": "Bot auto-play untuk Warga +62, game monopoli satir Indonesia. Bot ini mengurus satu pertandingan penuh: membuat room, mengundang akun-akunmu, mengocok dadu tepat di zona ★ Perfect, mengambil keputusan beli/bangun/gadai/pinjam.",
@@ -6164,14 +6190,6 @@
       "language": "TypeScript",
       "stars": 1,
       "pushedAt": "2026-12-09"
-    },
-    {
-      "name": "claude-statusline",
-      "url": "https://github.com/ilramdhan/claude-statusline",
-      "description": "Compact, fast status line for Claude Code — model, branch, worktree, context, rate limits & cost at a glance",
-      "language": "Shell",
-      "stars": 3,
-      "pushedAt": "2026-11-07"
     }
   ],
   "projects": {
@@ -6197,7 +6215,7 @@
       "stars": 1,
       "forks": 0,
       "language": "TypeScript",
-      "pushedAt": "2027-01-01T08:28:58Z"
+      "pushedAt": "2027-01-02T08:28:07Z"
     },
     "ilramdhan/second-brain": {
       "stars": 9,
